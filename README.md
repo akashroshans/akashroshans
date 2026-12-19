@@ -5,7 +5,7 @@
 
 <!-- Animated Typing SVG -->
 <a href="https://github.com/akashroshans">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Computer+Science+Engineer;AI+%26+ML+Enthusiast+%7C+LLM+Builder;Full-Stack+Developer+%7C+Applied+Researcher;Turning+Ideas+Into+Useful+Products" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Computer+Science+Engineer;AI+%26+ML+Enthusiast+%7C+Software+Developer;Full-Stack+Developer+%7C+Enthusiast;Turning+Ideas+Into+Useful+Products" alt="Typing SVG" />
 </a>
 
 <br/>
